@@ -1,0 +1,192 @@
+[
+    {
+        "seed": 0,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2548,
+            "sieu_toi_han": 1452
+        },
+        "so_lop_3": {
+            "can_toi_han": 2548,
+            "sieu_toi_han_yeu": 536,
+            "sieu_toi_han_manh": 916
+        },
+        "R_peak_mean": 1.4983444108309496,
+        "R_peak_std": 2.4626410547494513
+    },
+    {
+        "seed": 1,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2567,
+            "sieu_toi_han": 1433
+        },
+        "so_lop_3": {
+            "can_toi_han": 2567,
+            "sieu_toi_han_yeu": 503,
+            "sieu_toi_han_manh": 930
+        },
+        "R_peak_mean": 1.5132281251268564,
+        "R_peak_std": 2.5770683869567472
+    },
+    {
+        "seed": 2,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2544,
+            "sieu_toi_han": 1456
+        },
+        "so_lop_3": {
+            "can_toi_han": 2544,
+            "sieu_toi_han_yeu": 492,
+            "sieu_toi_han_manh": 964
+        },
+        "R_peak_mean": 1.579989514209086,
+        "R_peak_std": 2.6580105685301625
+    },
+    {
+        "seed": 3,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2542,
+            "sieu_toi_han": 1458
+        },
+        "so_lop_3": {
+            "can_toi_han": 2542,
+            "sieu_toi_han_yeu": 491,
+            "sieu_toi_han_manh": 967
+        },
+        "R_peak_mean": 1.59082757580659,
+        "R_peak_std": 2.714508481683427
+    },
+    {
+        "seed": 4,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2484,
+            "sieu_toi_han": 1516
+        },
+        "so_lop_3": {
+            "can_toi_han": 2484,
+            "sieu_toi_han_yeu": 518,
+            "sieu_toi_han_manh": 998
+        },
+        "R_peak_mean": 1.6485906645915707,
+        "R_peak_std": 2.7841962037300614
+    },
+    {
+        "seed": 5,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2586,
+            "sieu_toi_han": 1414
+        },
+        "so_lop_3": {
+            "can_toi_han": 2586,
+            "sieu_toi_han_yeu": 491,
+            "sieu_toi_han_manh": 923
+        },
+        "R_peak_mean": 1.5037659521467464,
+        "R_peak_std": 2.6036319492574513
+    },
+    {
+        "seed": 6,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2547,
+            "sieu_toi_han": 1453
+        },
+        "so_lop_3": {
+            "can_toi_han": 2547,
+            "sieu_toi_han_yeu": 526,
+            "sieu_toi_han_manh": 927
+        },
+        "R_peak_mean": 1.546712773190143,
+        "R_peak_std": 2.625311853279113
+    },
+    {
+        "seed": 7,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2515,
+            "sieu_toi_han": 1485
+        },
+        "so_lop_3": {
+            "can_toi_han": 2515,
+            "sieu_toi_han_yeu": 510,
+            "sieu_toi_han_manh": 975
+        },
+        "R_peak_mean": 1.5443422010891104,
+        "R_peak_std": 2.56186010763541
+    },
+    {
+        "seed": 8,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2575,
+            "sieu_toi_han": 1425
+        },
+        "so_lop_3": {
+            "can_toi_han": 2575,
+            "sieu_toi_han_yeu": 542,
+            "sieu_toi_han_manh": 883
+        },
+        "R_peak_mean": 1.4555552222231658,
+        "R_peak_std": 2.4522830268534
+    },
+    {
+        "seed": 9,
+        "n_quy_dao": 4000,
+        "n_diem_moi_quy_dao": 6001,
+        "tong_so_diem": 24004000,
+        "thoi_gian_mo_phong": 60.0,
+        "buoc_thoi_gian": 0.01,
+        "so_lop_2": {
+            "can_toi_han": 2535,
+            "sieu_toi_han": 1465
+        },
+        "so_lop_3": {
+            "can_toi_han": 2535,
+            "sieu_toi_han_yeu": 522,
+            "sieu_toi_han_manh": 943
+        },
+        "R_peak_mean": 1.559360948635812,
+        "R_peak_std": 2.6151502352589517
+    }
+]
